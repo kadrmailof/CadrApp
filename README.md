@@ -2,7 +2,7 @@
 
 Видеоплеер для Windows, в котором кино смотрят вместе с друзьями.
 
-**Скачать:** [последняя версия](https://github.com/kadrmailof/CadrApp/releases/latest)
+**Скачать:** [Kadr-Setup.exe](https://github.com/kadrmailof/CadrApp/releases/latest/download/Kadr-Setup.exe), дальше обновляется сам
 
 Сайт: https://kadrmailof.github.io/CadrApp/
 
